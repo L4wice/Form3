@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Form3",
+    "slug": "form3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "main": "index.js",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
